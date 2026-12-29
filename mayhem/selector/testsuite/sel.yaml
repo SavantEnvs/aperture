@@ -1,0 +1,10 @@
+service: svc.default.svc.cluster.local
+agent_group: default
+control_point: ingress
+label_matcher:
+  match_labels:
+    user_type: premium
+  match_expressions:
+    - key: tier
+      operator: In
+      values: [a, b]

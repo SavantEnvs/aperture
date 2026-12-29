@@ -1,0 +1,9 @@
+project: savantenvs/aperture
+target: port_map
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/port_map/testsuite
+cmds:
+  - cmd: /mayhem/port_map
+    libfuzzer: true
+    timeout: 10

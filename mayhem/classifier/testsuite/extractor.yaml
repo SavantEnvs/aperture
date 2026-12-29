@@ -1,0 +1,7 @@
+selectors:
+  - service: svc.default.svc.cluster.local
+    control_point: ingress
+rules:
+  ua:
+    extractor:
+      from: request.http.headers.user-agent

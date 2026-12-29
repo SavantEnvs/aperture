@@ -1,0 +1,9 @@
+project: savantenvs/aperture
+target: checkhttp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/checkhttp/testsuite
+cmds:
+  - cmd: /mayhem/checkhttp
+    libfuzzer: true
+    timeout: 10

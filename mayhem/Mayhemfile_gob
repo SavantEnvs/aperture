@@ -1,0 +1,9 @@
+project: savantenvs/aperture
+target: gob
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gob/testsuite
+cmds:
+  - cmd: /mayhem/gob
+    libfuzzer: true
+    timeout: 10

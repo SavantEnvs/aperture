@@ -1,0 +1,44 @@
+# Packages whose pre-built test binaries mayhem/test.sh runs (offline unit suites under pkg/ and extensions/).
+# Excluded on purpose:
+#   operator/...  suites need envtest (kube-apiserver + etcd binaries).
+#   pkg/otelcollector/metricsprocessor/internal  "Sets global cache dimensions" fails intermittently (flaky upstream).
+#   pkg/policies/flowcontrol/service/check  needs /etc/aperture/check-test/config/check-test.yaml (non-root, read-only image).
+pkg/alerts
+pkg/cache
+pkg/config
+pkg/discovery/entities
+pkg/dmap-funcs/concurrency-limiter
+pkg/dmap-funcs/rate-limiter
+pkg/jobs
+pkg/log
+pkg/multi-matcher
+pkg/notifiers
+pkg/otelcollector
+pkg/otelcollector/adapterconnector
+pkg/otelcollector/alertsreceiver
+pkg/otelcollector/config
+pkg/otelcollector/metricsprocessor
+pkg/otelcollector/rollupprocessor
+pkg/peers
+pkg/policies/controlplane
+pkg/policies/controlplane/circuitfactory
+pkg/policies/controlplane/components
+pkg/policies/controlplane/components/controller
+pkg/policies/controlplane/runtime
+pkg/policies/controlplane/sim
+pkg/policies/flowcontrol
+pkg/policies/flowcontrol/actuators/load-scheduler
+pkg/policies/flowcontrol/resources/classifier
+pkg/policies/flowcontrol/resources/classifier/extractors
+pkg/policies/flowcontrol/resources/fluxmeter
+pkg/policies/flowcontrol/selectors
+pkg/policies/flowcontrol/service-getter
+pkg/policies/flowcontrol/service/checkhttp
+pkg/policies/flowcontrol/service/checkhttp/baggage
+pkg/policies/flowcontrol/service/envoy
+pkg/policies/flowcontrol/service/envoy/baggage
+pkg/scheduler
+pkg/status
+extensions/fluxninja/heartbeats
+extensions/fluxninja/otel
+extensions/sentry

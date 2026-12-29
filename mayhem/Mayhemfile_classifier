@@ -1,0 +1,9 @@
+project: savantenvs/aperture
+target: classifier
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/classifier/testsuite
+cmds:
+  - cmd: /mayhem/classifier
+    libfuzzer: true
+    timeout: 10

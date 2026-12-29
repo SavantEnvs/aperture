@@ -1,0 +1,12 @@
+selectors:
+  - service: svc.default.svc.cluster.local
+    control_point: ingress
+rules:
+  ua:
+    rego:
+      labels:
+        user:
+          telemetry: true
+      module: |
+        package my.rego.pkg
+        user = input.attributes.request.http.headers["user-agent"]
